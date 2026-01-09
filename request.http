@@ -1,0 +1,27 @@
+###Send request to create a new user
+POST http://localhost:3000/sendETH/sendTransaction
+Content-Type: application/json
+
+{
+    "privateKey": "0x43a5a2369b82cf69b0017561511f38f7845eb08f4183bf354832322610f0747e",
+    "receiverAddress": "0x7f10e558bdF63582682B6eafF344e194C627d0a2",
+    "value":0.5
+}
+
+### Get history of Transfer event
+GET http://localhost:3000/read-event/eventHistory/Transfer
+
+###Get contract name
+GET http://localhost:3000/smart-contract-read/readContract
+
+###Get contract decimals
+GET http://localhost:3000/smart-contract-read/readSymbol
+
+###Transfer amount
+
+POST http://localhost:3000/smart-contract-write/transferETH
+Content-Type: application/json
+
+{
+    "privateKey": "0x43a5a2369b82cf69b0017561511f38f7845eb08f4183bf354832322610f0747e"
+}
